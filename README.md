@@ -34,3 +34,11 @@ Layar sentuh didukung (tombol arah + E + mobil + turbo muncul otomatis).
 - `node --check` pada JavaScript: lolos tanpa error sintaks
 - Headless Chromium: halaman judul & gameplay ter-render normal
 - Mode self-test `index.html?autotest` mensimulasikan jalan, menyetir, bicara NPC, mengumpulkan 8 kristal, dan menang → `AUTOTEST won=true crystals=8/8`
+
+## make.fun bounty
+
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/PDThors/embervale/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/PDThors/embervale/reward.svg)
+
+Bounty page: https://make.fun/bounty/best-open-world-game-20261224-0000
