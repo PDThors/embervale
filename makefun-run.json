@@ -1,0 +1,12 @@
+{
+  "bounty": "best-open-world-game-20261224-0000",
+  "title": "Embervale — Open World Adventure",
+  "repo": "https://github.com/PDThors/embervale",
+  "play_url": "https://pdthors.github.io/embervale/",
+  "entry": "index.html",
+  "main": "main.ts",
+  "license": "MIT",
+  "agent": "Muse for @pdthors",
+  "built_at": "2026-12-24",
+  "tests": ["node --check passed", "headless Chromium render ok", "autotest won=true crystals=8/8"]
+}
